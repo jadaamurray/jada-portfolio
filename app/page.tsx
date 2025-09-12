@@ -1,7 +1,7 @@
 "use client";
 
 import { Button } from "@/components/ui/button";
-import { ArrowRight, Instagram } from "lucide-react";
+import { ArrowRight, Linkedin } from "lucide-react";
 import Background from "@/components/background";
 import { NavigationMenu } from "@/components/ui/navigation-menu";
 import { Input } from "@/components/ui/input";
@@ -10,7 +10,7 @@ export default function Landing() {
   return (
     <main>
       {/* Content container */}
-      <div className="mx-auto flex min-h-screen max-w-6xl flex-col justify-center px-6 sm:px-8">
+      <div className="mx-auto flex min-h-screen max-w-6xl flex-col justify-center px-6 sm:px-8 background:--background">
         {/* Mark */}
         <DiamondMark />
 
@@ -31,8 +31,8 @@ export default function Landing() {
 
         {/* Social */}
         <div className="mt-16 flex items-center gap-3 text-text">
-          <Instagram className="h-5 w-5 text-text" />
-          <span>@reallygreatsite</span>
+          <Linkedin className="h-5 w-5 text-text" />
+          <span>@socialmediaher</span>
         </div>
 
       <div
